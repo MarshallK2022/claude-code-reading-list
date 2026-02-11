@@ -42,6 +42,8 @@ For each major theme, find TWO articles:
 
 Use web search to find 2-4 theme pairs (4-8 articles total) from reputable sources. Every recommendation MUST include a working URL — use markdown link format `[Title](url)`.
 
+**IMPORTANT:** Use WebSearch ONLY — do NOT fetch or download article pages. Base your recommendations and descriptions on search result snippets alone. This keeps token usage low and avoids unnecessary permissions.
+
 **4. Present the reading list:**
 
 Format as:
