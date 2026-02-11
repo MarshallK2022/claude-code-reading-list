@@ -1,12 +1,18 @@
 ---
-description: "Suggest technical + strategic reading based on your learnings"
+description: "Suggest technical + strategic reading based on your learnings and recent work"
 ---
 
-Generate a personalized reading list based on accumulated learnings and reading wisdom.
+Generate a personalized reading list based on what the user is working on right now AND their accumulated learnings.
 
-**1. Analyze the user's knowledge:**
+**1. Analyze the user's knowledge from two sources:**
 
-Read these files:
+**Recent context (highest priority):** Review the current conversation for:
+- What problems they've been solving
+- What technologies and patterns they've been working with
+- What bugs they just fixed or features they just built
+- What questions or uncertainties came up
+
+**Accumulated learnings:** Read these files:
 - @~/.claude/learnings/index.md (engineering patterns)
 - @~/.claude/learnings/bugs.md (recent bug patterns)
 - @~/.claude/learnings/architecture.md (design decisions)
@@ -14,10 +20,12 @@ Read these files:
 
 **2. Identify themes and gaps:**
 
-- What patterns appear repeatedly?
+- What is the user actively working on right now? (prioritize this)
+- What patterns appear repeatedly across learnings?
 - What domains is the user working in?
 - What concepts from reading wisdom could be deepened?
 - Where are there related topics the user hasn't explored?
+- What did they just encounter that they could learn more deeply about?
 
 **3. Search for paired articles per theme:**
 
