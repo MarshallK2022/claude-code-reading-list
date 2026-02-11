@@ -12,28 +12,21 @@ When you run `/reading-list`, Claude Code:
 4. **Searches for paired articles** per theme:
    - **Technical**: Implementation details, code patterns, best practices
    - **Strategic**: The same principle abstracted beyond code - applied to management, organizational design, or systems thinking
-4. **Presents a reading list** organized by theme
+5. **Saves a styled HTML reading list** to `~/Downloads/reading-list.html`
 
 The idea: a lesson learned debugging Chrome extensions should inform how you think about coordination problems everywhere. Technical depth paired with strategic abstraction compounds your learning across domains.
 
 ## Example Output
 
-```
-## Your Learning Themes
-- Message passing & cross-context communication: 5 learnings captured
-- Defensive timeouts & fail-fast patterns: 3 learnings captured
+The skill generates a standalone HTML file with purple/indigo gradient styling, theme pills, and article cards with linked titles:
 
-## Suggested Reading
+![Reading list example](https://img.shields.io/badge/output-styled_HTML-7c3aed?style=flat-square)
 
-### Message Passing & Cross-Context Communication
-
-**Technical:** [Chrome Extension Message Passing Architecture](https://developer.chrome.com/docs/extensions/develop/concepts/messaging) - Chrome Developers
-Why: Deepens understanding of content script isolation patterns you've encountered
-
-**Strategic:** [Coordination in Distributed Teams](https://hbr.org/example) - Harvard Business Review
-Why: Message bridges in code mirror coordination protocols in organizations -
-     same pattern, different domain
-```
+Each article card includes:
+- **Type badge** (Technical or Strategic)
+- **Linked title** to the source
+- **Source and date**
+- **Why** - how it connects to your specific learnings
 
 ## Installation
 

@@ -72,7 +72,19 @@ Why: [Technical connection]
 Why: [Cross-domain application]
 ```
 
-**5. Offer to track:**
+**5. Save as HTML:**
+
+Write the reading list to `~/Downloads/reading-list.html` as a styled standalone HTML page:
+- Light purple/indigo gradient background (`#f5f3ff` → `#ede9fe` → `#e0e7ff`)
+- White cards with hover shadows, 720px max-width centered
+- Gradient heading text (`#7c3aed` → `#4f46e5`)
+- Theme pills across the top
+- Each article as a card with type badge (purple for Technical, amber for Strategic), linked title, source, and "Why" explanation
+- Use `-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif` font stack
+- All CSS inline in a `<style>` block, no external dependencies
+- Include today's date in the header
+
+**6. Offer to track:**
 
 Ask: "Want me to save any of these to check later?"
 
