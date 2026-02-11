@@ -40,7 +40,7 @@ For each major theme, find TWO articles:
    - Shows how the same concept applies in management, operations, or other domains
    - Examples: "message passing" → coordination theory; "defensive timeouts" → fail-fast organizational decisions; "multi-signal classification" → decision-making under uncertainty
 
-Use web search to find 2-4 theme pairs (4-8 articles total) from reputable sources.
+Use web search to find 2-4 theme pairs (4-8 articles total) from reputable sources. Every recommendation MUST include a working URL — use markdown link format `[Title](url)`.
 
 **4. Present the reading list:**
 
@@ -55,23 +55,19 @@ Format as:
 
 ### [Theme 1]
 
-**Technical:** [Article Title] - [Source]
+**Technical:** [Article Title](https://actual-url.com) - [Source]
 Why: [How it deepens the technical pattern]
-Link: [URL]
 
-**Strategic:** [Article Title] - [Source]
+**Strategic:** [Article Title](https://actual-url.com) - [Source]
 Why: [How this principle applies beyond code - in teams, orgs, or other domains]
-Link: [URL]
 
 ### [Theme 2]
 
-**Technical:** [Article Title] - [Source]
+**Technical:** [Article Title](https://actual-url.com) - [Source]
 Why: [Technical connection]
-Link: [URL]
 
-**Strategic:** [Article Title] - [Source]
+**Strategic:** [Article Title](https://actual-url.com) - [Source]
 Why: [Cross-domain application]
-Link: [URL]
 ```
 
 **5. Offer to track:**
