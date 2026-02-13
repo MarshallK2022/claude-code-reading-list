@@ -16,14 +16,12 @@ Generate a personalized reading list based on what the user is working on right 
 - @~/.claude/learnings/index.md (engineering patterns)
 - @~/.claude/learnings/bugs.md (recent bug patterns)
 - @~/.claude/learnings/architecture.md (design decisions)
-- ~/Downloads/wuwt-wisdom-export.json (reading wisdom, if exists)
 
 **2. Identify themes and gaps:**
 
 - What is the user actively working on right now? (prioritize this)
 - What patterns appear repeatedly across learnings?
 - What domains is the user working in?
-- What concepts from reading wisdom could be deepened?
 - Where are there related topics the user hasn't explored?
 - What did they just encounter that they could learn more deeply about?
 
